@@ -280,11 +280,11 @@
     },
     "nixugen": {
       "locked": {
-        "lastModified": 1795879178,
-        "narHash": "sha256-x98VgEzgeG3TTzlodP5nKEzW8mFXk/WSlnsdoUf/INg=",
+        "lastModified": 1795965708,
+        "narHash": "sha256-l+jBhZc/FM1Cseg4bXN8n/eOqEl5uTeDw5e00Yi/qNQ=",
         "owner": "pyndys",
         "repo": "nixugen",
-        "rev": "47bbfc8e973a87a4fea731b86b92b87034a60839",
+        "rev": "0bc5b4f2ebe30bb32bb0d1cb29ce87f4f493573e",
         "type": "github"
       },
       "original": {

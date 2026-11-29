@@ -1,5 +1,7 @@
 { pkgs, ... }:
 {
+  environment.sessionVariables.EDITOR = "hx";
+
   hjem.users.pyndys = {
     imports = [ ./matugen.nix ];
     packages = [ pkgs.helix_git ];

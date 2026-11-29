@@ -1,6 +1,5 @@
 {
   imports = [
-    ./environment.nix
     ./fzf.nix
     ./git.nix
     ./glow
