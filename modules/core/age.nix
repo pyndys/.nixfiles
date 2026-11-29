@@ -10,14 +10,20 @@
         group = "users";
         mode = "0600";
       };
-      "mihomo-config" = {
-        file = ../../secrets/mihomo-config.age;
+      "hashed-password" = {
+        file = ../../secrets/hashed-password.age;
         owner = "root";
         group = "root";
         mode = "0400";
       };
-      "password" = {
-        file = ../../secrets/password.age;
+      "luks-password" = {
+        file = ../../secrets/luks-password.age;
+        owner = "root";
+        group = "root";
+        mode = "0400";
+      };
+      "mihomo-config" = {
+        file = ../../secrets/mihomo-config.age;
         owner = "root";
         group = "root";
         mode = "0400";

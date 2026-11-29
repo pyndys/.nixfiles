@@ -1,4 +1,4 @@
-{ inputs, ... }:
+{ inputs, config, ... }:
 {
   imports = [ inputs.disko.nixosModules.disko ];
 
@@ -24,6 +24,7 @@
             type = "luks";
             name = "crypted";
             settings.allowDiscards = true; # Enable TRIM on the NVMe drive
+            passwordFile = config.age.secrets."luks-password".path;
             content = {
               type = "filesystem";
               format = "ext4";

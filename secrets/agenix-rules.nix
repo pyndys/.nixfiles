@@ -4,6 +4,7 @@ let
 in
 {
   "github-ssh.age".publicKeys = [ me ];
+  "hashed-password.age".publicKeys = [ me ];
+  "luks-password.age".publicKeys = [ me ];
   "mihomo-config.age".publicKeys = [ me ];
-  "password.age".publicKeys = [ me ];
 }

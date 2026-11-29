@@ -9,6 +9,6 @@
       "input"
     ];
     shell = config.programs.zsh.package;
-    hashedPasswordFile = config.age.secrets."password".path;
+    hashedPasswordFile = config.age.secrets."hashed-password".path;
   };
 }
