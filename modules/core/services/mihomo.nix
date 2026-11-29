@@ -1,7 +1,7 @@
 { config, pkgs, ... }: {
   services.mihomo = {
     enable = true;
-    configFile = config.age.secrets."clash-config".path;
+    configFile = config.age.secrets."mihomo-config".path;
     tunMode = true;
     webui = pkgs.metacubexd;
   };
