@@ -4,7 +4,7 @@
 
   hjem.users.pyndys = {
     imports = [ ./matugen.nix ];
-    packages = [ pkgs.helix_git ];
+    packages = [ pkgs.helix ];
 
     xdg.config.files = {
       "helix/config.toml".source = (pkgs.formats.toml { }).generate "hx_config.toml" {
