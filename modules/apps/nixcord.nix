@@ -1,14 +1,15 @@
 { inputs, ... }:
 {
-  imports = [ inputs.nixcord.nixosModules.nixcord ];
-
-  programs.nixcord = {
-    enable = true;
-    discord = {
-      enable = false;
-      phoenix = {
-        enable = true;
-        patch.enable = true;
+  hjem = {
+    extraModules = [ inputs.nixcord.hjemModules.nixcord ];
+    users.pyndys.programs.nixcord = {
+      enable = true;
+      discord = {
+        enable = false;
+        phoenix = {
+          enable = true;
+          patch.enable = true;
+        };
       };
     };
   };
