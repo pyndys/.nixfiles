@@ -1,7 +1,7 @@
 {
   imports = [
     ./eac.nix
-    ./heroic
+    ./epic-games-launcher.nix
     ./packages.nix
     ./prismlauncher
     ./steam
