@@ -1,10 +1,17 @@
-{ pkgs, ... }:
+{ config, pkgs, ... }:
+let
+  xdg = config.hjem.users.pyndys.xdg;
+in
 {
   environment.sessionVariables.EDITOR = "hx";
 
   hjem.users.pyndys = {
-    imports = [ ./matugen.nix ];
     packages = [ pkgs.helix ];
+
+    programs.matugen.settings.templates.helix = {
+      input_path = pkgs.matugenTemplates.helix.noctalia;
+      output_path = "${xdg.config.directory}/helix/themes/matugen.toml";
+    };
 
     xdg.config.files = {
       "helix/config.toml".source = (pkgs.formats.toml { }).generate "hx_config.toml" {

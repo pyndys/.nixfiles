@@ -1,7 +1,7 @@
 {
   imports = [
     ./dux
-    ./ghostty
+    ./ghostty.nix
     ./matugen.nix
     ./niri.nix
     ./packages.nix

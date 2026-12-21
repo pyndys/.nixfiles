@@ -4,6 +4,6 @@
     ./metrolist
     ./nixcord.nix
     ./packages.nix
-    ./zathura
+    ./zathura.nix
   ];
 }

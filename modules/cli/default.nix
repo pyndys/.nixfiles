@@ -2,10 +2,10 @@
   imports = [
     ./fzf.nix
     ./git.nix
-    ./glow
-    ./helix
+    ./glow.nix
+    ./helix.nix
     ./nh.nix
-    ./opencode
+    ./opencode.nix
     ./packages.nix
     ./ssh.nix
     ./zoxide.nix
