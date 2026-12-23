@@ -1,6 +1,6 @@
 { inputs, ... }:
 {
-  imports = [ inputs.agenix.nixosModules.default ];
+  imports = [ inputs.ragenix.nixosModules.default ];
   age = {
     identityPaths = [ "/etc/agenix/id_ed25519" ];
     secrets = {

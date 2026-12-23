@@ -1,7 +1,7 @@
 {
   imports = [
     ./localsend.nix
-    ./metrolist
+    ./metrolist.nix
     ./nixcord.nix
     ./packages.nix
     ./zathura.nix
