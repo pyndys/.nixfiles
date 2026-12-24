@@ -8,6 +8,7 @@
     ./nix.nix
     ./security
     ./services
+    ./packages.nix
     ./time.nix
     ./users.nix
   ];
