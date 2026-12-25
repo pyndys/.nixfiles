@@ -12,10 +12,9 @@
     tree
 
     ## Dev
-    gopls
     markdown-oxide
     nil
+    nixfmt-rs
     ruff
-    rust-analyzer
   ];
 }
