@@ -45,6 +45,21 @@
     },
     "crane": {
       "locked": {
+        "lastModified": 1797383977,
+        "narHash": "sha256-u1XjFo2JhkMnUTMTEdR1GiI5LOnFJf24fobt1D9U9OQ=",
+        "owner": "ipetkov",
+        "repo": "crane",
+        "rev": "d998cece3aa3e1b6bbb405f361af53b7e3682406",
+        "type": "github"
+      },
+      "original": {
+        "owner": "ipetkov",
+        "repo": "crane",
+        "type": "github"
+      }
+    },
+    "crane_2": {
+      "locked": {
         "lastModified": 1796168165,
         "narHash": "sha256-YWX0RjFUUEPLpV0YAtHc9YNWkcR8Y7RDJ97E5Dmo5gE=",
         "owner": "ipetkov",
@@ -116,27 +131,6 @@
       "original": {
         "owner": "Hy4ri",
         "repo": "epic-games-launcher-flake",
-        "type": "github"
-      }
-    },
-    "fast-nix-gc": {
-      "inputs": {
-        "nix-darwin": "nix-darwin",
-        "nixpkgs": [
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1797511410,
-        "narHash": "sha256-WAp8aaPEaaFMOWQHl/Z52kaxgN6hGRp6KniGzMKQmjE=",
-        "owner": "Mic92",
-        "repo": "fast-nix-gc",
-        "rev": "5d552a66cc7bf355a5381696c133248cb2d6a24e",
-        "type": "github"
-      },
-      "original": {
-        "owner": "Mic92",
-        "repo": "fast-nix-gc",
         "type": "github"
       }
     },
@@ -270,6 +264,27 @@
         "type": "github"
       }
     },
+    "iets": {
+      "inputs": {
+        "crane": "crane",
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1798226997,
+        "narHash": "sha256-3llE7n4Oyg5U5jzOhj9oFH45NEXr1C/lnaT3BXFp838=",
+        "owner": "numtide",
+        "repo": "iets",
+        "rev": "51ce09e8afd54cdc18e6a7d2ca1c6ad21a4486f9",
+        "type": "github"
+      },
+      "original": {
+        "owner": "numtide",
+        "repo": "iets",
+        "type": "github"
+      }
+    },
     "metrolist": {
       "inputs": {
         "nixpkgs": [
@@ -277,11 +292,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798222968,
-        "narHash": "sha256-0cRxeewgYYpZ1ZEeK9iQ+IS9eLYh0r/yEqq8YBh7Y10=",
+        "lastModified": 1798230120,
+        "narHash": "sha256-OYCbp55jUA5QWhFWJNl7geD9Cvk2Xvku1DwMAd7OWR8=",
         "owner": "MetrolistGroup",
         "repo": "Metrolist",
-        "rev": "0ebb0cef87e66d1112726d72b1823b971cbf3f45",
+        "rev": "7193eaab6429f0b09c9b9a34c00b839f9cb26c93",
         "type": "github"
       },
       "original": {
@@ -313,27 +328,6 @@
     "nix-darwin": {
       "inputs": {
         "nixpkgs": [
-          "fast-nix-gc",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1797251440,
-        "narHash": "sha256-22TZjBtGy9roGhrz1kd/8Q8opk70P/y2jgX/uFmaJ30=",
-        "owner": "nix-darwin",
-        "repo": "nix-darwin",
-        "rev": "d1d4fc287230732340526089eb0a23a8563a1e41",
-        "type": "github"
-      },
-      "original": {
-        "owner": "nix-darwin",
-        "repo": "nix-darwin",
-        "type": "github"
-      }
-    },
-    "nix-darwin_2": {
-      "inputs": {
-        "nixpkgs": [
           "nixcord",
           "nixpkgs"
         ]
@@ -356,7 +350,7 @@
     "nixcord": {
       "inputs": {
         "home-manager": "home-manager",
-        "nix-darwin": "nix-darwin_2",
+        "nix-darwin": "nix-darwin",
         "nixpkgs": [
           "nixpkgs"
         ],
@@ -466,7 +460,7 @@
     "ragenix": {
       "inputs": {
         "agenix": "agenix",
-        "crane": "crane",
+        "crane": "crane_2",
         "flake-utils": "flake-utils",
         "nixpkgs": [
           "nixpkgs"
@@ -493,9 +487,9 @@
         "disko": "disko",
         "dux-plugin-registry": "dux-plugin-registry",
         "epic-games-launcher": "epic-games-launcher",
-        "fast-nix-gc": "fast-nix-gc",
         "helium": "helium",
         "hjem": "hjem",
+        "iets": "iets",
         "metrolist": "metrolist",
         "nix-cachyos-kernel": "nix-cachyos-kernel",
         "nixcord": "nixcord",

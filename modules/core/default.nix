@@ -4,11 +4,11 @@
     ./boot.nix
     ./hjem.nix
     ./i18n.nix
+    ./iets.nix
     ./networking
     ./nix.nix
     ./security
     ./services
-    ./packages.nix
     ./time.nix
     ./users.nix
   ];
