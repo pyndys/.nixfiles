@@ -101,11 +101,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798204274,
-        "narHash": "sha256-JkdAr5AyUtMyvJS5kwwBKBpcz+umnTAPQTAW0KqoZ1w=",
+        "lastModified": 1798288506,
+        "narHash": "sha256-n+beQ38qIsfxR0pizsliI6fIbQPQmpfr1SCOm3x+L24=",
         "owner": "duxlabs-dev",
         "repo": "dux-plugin-registry",
-        "rev": "6ab98651d6dff41b9ec9b00bd3dabb4e38be2182",
+        "rev": "98a83b6b0d00c641e4833c24bb89840c3352264e",
         "type": "github"
       },
       "original": {
@@ -272,11 +272,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798226997,
-        "narHash": "sha256-3llE7n4Oyg5U5jzOhj9oFH45NEXr1C/lnaT3BXFp838=",
+        "lastModified": 1798297519,
+        "narHash": "sha256-m4KLGdxQjg1CwiEdTKPI3E1DJJ5RLNqs9fc+DhZiyIA=",
         "owner": "numtide",
         "repo": "iets",
-        "rev": "51ce09e8afd54cdc18e6a7d2ca1c6ad21a4486f9",
+        "rev": "517b8824e4161e6ddb19e75e910aa10451aa4d1a",
         "type": "github"
       },
       "original": {
@@ -292,11 +292,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798230120,
-        "narHash": "sha256-OYCbp55jUA5QWhFWJNl7geD9Cvk2Xvku1DwMAd7OWR8=",
+        "lastModified": 1798282198,
+        "narHash": "sha256-jBLJklVb+jpBlGRY1TLNccbXOpxLeC1jn542Rn9FMv8=",
         "owner": "MetrolistGroup",
         "repo": "Metrolist",
-        "rev": "7193eaab6429f0b09c9b9a34c00b839f9cb26c93",
+        "rev": "446f238827b996b88b984d92fb397efce3dfc9f3",
         "type": "github"
       },
       "original": {
@@ -359,11 +359,11 @@
         "treefmt-nix": "treefmt-nix"
       },
       "locked": {
-        "lastModified": 1798221353,
-        "narHash": "sha256-LhWTxE/cYbe28pESv1+D3O5kuLtzp7k8DQKzXYOXNus=",
+        "lastModified": 1798281707,
+        "narHash": "sha256-JZeV/ySnR5VQDVfNfnFTtXc10e3CJ2dfUx5ZlQAGON8=",
         "owner": "4evy",
         "repo": "nixcord",
-        "rev": "a7254c307e1e1e567b12f5eecd916d9ebe61e04e",
+        "rev": "e017ef63ca4a765602dd0b98a7d23ae950aa32a2",
         "type": "github"
       },
       "original": {
@@ -444,11 +444,11 @@
     },
     "nixugen": {
       "locked": {
-        "lastModified": 1798205193,
-        "narHash": "sha256-NEaLcEd5rC2R0aNC1c+UegKLX5yZBQ9HJGee8Axr040=",
+        "lastModified": 1798289081,
+        "narHash": "sha256-GVphrYwTOqeI7vIEkyOGLOzAExJ6HYVwqfnOeZg71+I=",
         "owner": "pyndys",
         "repo": "nixugen",
-        "rev": "d3bbfad0495c38a2cb8a1af48cb11506173f4e14",
+        "rev": "a939b36c965928acc6f3bb827423d4b496db1b59",
         "type": "github"
       },
       "original": {

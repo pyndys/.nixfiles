@@ -1,4 +1,7 @@
-{ inputs, ... }: {
+{ inputs, pkgs, ... }: {
   imports = [ inputs.iets.nixosModules.default ];
-  iets.classic.enable = true;
+  iets = {
+    classic.enable = true;
+    package = pkgs.iets;
+  };
 }
