@@ -34,11 +34,6 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    iets = {
-      url = "github:numtide/iets";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-
     metrolist = {
       url = "github:MetrolistGroup/Metrolist";
       inputs.nixpkgs.follows = "nixpkgs";

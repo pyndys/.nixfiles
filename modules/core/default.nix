@@ -4,7 +4,6 @@
     ./boot.nix
     ./hjem.nix
     ./i18n.nix
-    ./iets.nix
     ./networking
     ./nix.nix
     ./security
