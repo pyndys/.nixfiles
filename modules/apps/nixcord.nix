@@ -6,7 +6,15 @@
       enable = true;
       discord.phoenix = {
         enable = true;
-        patch.enable = true;
+        clientMod = "sunbird";
+      };
+      config.plugins.sunbird = {
+        anonymise-file-names.enable = true;
+        call-timer.enable = true;
+        clear-urls.enable = true;
+        game-activity-toggle.enable = true;
+        no-ads.enable = true;
+        no-telemetry.enable = true;
       };
     };
   };
