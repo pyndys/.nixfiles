@@ -10,10 +10,12 @@
       };
       config.plugins.sunbird = {
         anonymise-file-names.enable = true;
+        blur-nsfw.enable = true;
         call-timer.enable = true;
         clear-urls.enable = true;
         game-activity-toggle.enable = true;
         no-ads.enable = true;
+        no-profile-themes.enable = true;
         no-telemetry.enable = true;
       };
     };
