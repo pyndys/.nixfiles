@@ -15,6 +15,7 @@
     markdown-oxide
     nil
     nixfmt-rs
+    python3
     ruff
   ];
 }
