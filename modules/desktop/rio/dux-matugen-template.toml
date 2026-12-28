@@ -1,0 +1,60 @@
+[colors]
+# Base
+background = "{{ colors.background.default.hex }}"
+foreground = "{{ colors.on_surface.default.hex }}"
+
+# Cursor
+cursor = "{{ colors.primary.default.hex }}"
+vi-cursor = "{{ colors.tertiary.default.hex }}"
+
+# Selection
+selection-background = "{{ colors.secondary_fixed_dim.default.hex }}"
+selection-foreground = "{{ colors.on_secondary.default.hex }}"
+
+# Navigation
+tabs = "{{ colors.on_surface_variant.default.hex }}"
+tabs-active = "{{ colors.primary.default.hex }}"
+bar = "{{ colors.surface.default.hex }}"
+split = "{{ colors.outline_variant.default.hex }}"
+
+# Search
+search-match-background = "{{ colors.primary_container.default.hex }}"
+search-match-foreground = "{{ colors.on_primary_container.default.hex }}"
+search-focused-match-background = "{{ colors.secondary.default.hex }}"
+search-focused-match-foreground = "{{ colors.on_secondary.default.hex }}"
+
+# Hints
+hint-foreground = "{{ colors.on_tertiary.default.hex }}"
+hint-background = "{{ colors.tertiary_container.default.hex }}"
+
+# Regular ANSI colors (0-7)
+black = "{{ dank16.color0.default.hex }}"
+red = "{{ dank16.color1.default.hex }}"
+green = "{{ dank16.color2.default.hex }}"
+yellow = "{{ dank16.color3.default.hex }}"
+blue = "{{ dank16.color4.default.hex }}"
+magenta = "{{ dank16.color5.default.hex }}"
+cyan = "{{ dank16.color6.default.hex }}"
+white = "{{ dank16.color7.default.hex }}"
+
+# Dim colors
+dim-black = "{{ colors.surface_container_lowest.default.hex }}"
+dim-red = "{{ colors.error.default.hex }}"
+dim-green = "{{ colors.secondary.default.hex }}"
+dim-yellow = "{{ colors.tertiary.default.hex }}"
+dim-blue = "{{ colors.primary.default.hex }}"
+dim-magenta = "{{ colors.secondary_container.default.hex }}"
+dim-cyan = "{{ colors.tertiary_container.default.hex }}"
+dim-white = "{{ colors.outline.default.hex }}"
+dim-foreground = "{{ colors.on_surface_variant.default.hex }}"
+
+# Light / Bright ANSI colors (8-15)
+light-black = "{{ dank16.color8.default.hex }}"
+light-red = "{{ dank16.color9.default.hex }}"
+light-green = "{{ dank16.color10.default.hex }}"
+light-yellow = "{{ dank16.color11.default.hex }}"
+light-blue = "{{ dank16.color12.default.hex }}"
+light-magenta = "{{ dank16.color13.default.hex }}"
+light-cyan = "{{ dank16.color14.default.hex }}"
+light-white = "{{ dank16.color15.default.hex }}"
+light-foreground = "{{ colors.on_surface.default.hex }}"

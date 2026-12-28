@@ -6,6 +6,7 @@
       cat = "bat";
       du = "dust";
       py = "python";
+      vi = "hx";
     };
 
     promptInit = ''
