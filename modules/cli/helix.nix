@@ -19,6 +19,10 @@ in
         editor = {
           color-modes = true;
           lsp.display-messages = false;
+          cursor-shape = {
+            normal = "bar";
+            insert = "bar";
+          };
         };
       };
 
